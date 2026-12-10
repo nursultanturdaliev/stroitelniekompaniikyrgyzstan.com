@@ -1,8 +1,14 @@
 {
-  "lastRunAt": "2026-12-09T18:39:12.270Z",
+  "lastRunAt": "2026-12-10T20:31:08.690Z",
   "totalPublished": 0,
   "items": [],
   "runs": [
+    {
+      "date": "2026-12-10",
+      "executedAt": "2026-12-10T20:31:08.690Z",
+      "publishedCount": 0,
+      "queuedCount": 5
+    },
     {
       "date": "2026-12-09",
       "executedAt": "2026-12-09T18:39:12.270Z",
@@ -714,12 +720,6 @@
     {
       "date": "2026-08-12",
       "executedAt": "2026-08-12T06:08:49.037Z",
-      "publishedCount": 0,
-      "queuedCount": 5
-    },
-    {
-      "date": "2026-08-11",
-      "executedAt": "2026-08-11T05:50:14.186Z",
       "publishedCount": 0,
       "queuedCount": 5
     }
